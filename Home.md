@@ -1,7 +1,11 @@
-## Requirements
+libthumbor is the python companion to the amazing [thumbor imaging service](https://github.com/globocom/thumbor/wiki).
 
-libthumbor requires pyDes to be installed. It **does not** require thumbor to
-be installed, though.
+* Requirements
+* Installing
+* Usage
+* Security
+* Django Support
+
 
 ## Installing
 
