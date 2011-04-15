@@ -9,7 +9,7 @@ In Django settings you can configure the URL for your thumbor server and securit
 * THUMBOR_SECURITY_KEY (defaults to 'my-security-key')
 * THUMBOR_SERVER (defaults to 'http://localhost:8888/')
 
-## Generic View - libthumbor.django.generate_url
+## Generic View - libthumbor.django.views.generate_url
 
 This view returns a thumbor encrypted URL and is a very good fit for client (Javascript) code that needs to create thumbor URLs. It uses the settings above to generate the URLs.
 
