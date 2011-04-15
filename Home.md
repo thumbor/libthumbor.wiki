@@ -6,12 +6,6 @@ libthumbor is the python companion to the amazing [thumbor imaging service](http
 * [[Security]]
 * [[Django Support]]
 
-
-## Installing
-
-You can install it with the very common `pip install libthumbor` or
-`easy_install libthumbor`.
-
 ## Using it
 
     from libthumbor import CryptoURL
