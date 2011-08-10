@@ -32,6 +32,8 @@ The full list of arguments to generate and it's default values are:
 
     valign = 'top', 'middle' or 'bottom' - horizontal alignment that thumbor should use for cropping;
 
+    fit_in = <bool> - flag that indicates that thumbor should fit the image in the box defined by width x height;
+
     smart = <bool> - flag that indicates that thumbor should use smart cropping;
 
 If you are using Django, proceed to our [[Django Support]] page. Otherwise, you can check the [[Security]] page
