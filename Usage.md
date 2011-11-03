@@ -36,4 +36,6 @@ The full list of arguments to generate and it's default values are:
 
     smart = <bool> - flag that indicates that thumbor should use smart cropping;
 
+    unsafe = <bool> - flag that indicates that thumbor doesn't need to decrypt the url;
+
 If you are using Django, proceed to our [[Django Support]] page. Otherwise, you can check the [[Security]] page
