@@ -30,7 +30,7 @@ The full list of arguments to generate and it's default values are:
 
     halign = 'left', 'center' or 'right' - horizontal alignment that thumbor should use for cropping;
 
-    valign = 'top', 'middle' or 'bottom' - horizontal alignment that thumbor should use for cropping;
+    valign = 'top', 'middle' or 'bottom' - vertical alignment that thumbor should use for cropping;
 
     fit_in = <bool> - flag that indicates that thumbor should fit the image in the box defined by width x height;
 
