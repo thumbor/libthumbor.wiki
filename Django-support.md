@@ -28,3 +28,7 @@ Thumbor also comes with an URL module that you can just include in your django p
 That way your project gets the following urls:
 
 * http://localhost:8000/gen_url/?width=200&height=300&image_url=localhost:8000/media/photo.jpg
+
+## Template tag
+
+Template tag support is available in the https://github.com/ricobl/django-thumbor lib.
