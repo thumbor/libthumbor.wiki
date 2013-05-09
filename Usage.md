@@ -1,4 +1,4 @@
-**IMPORTANT NOTICE**: As of 1.0 libthumbor by default generates URLs compatible only with thumbor >= 3.0.0. If you need to generate URLs for older versions of thumbor you'll need to pass `old=False` to `CryptoURL.generate`
+**IMPORTANT NOTICE**: As of 1.0 libthumbor by default generates URLs compatible only with thumbor >= 3.0.0. If you need to generate URLs for older versions of thumbor you'll need to pass `old=True` to `CryptoURL.generate`
 
 ## Using it
 
