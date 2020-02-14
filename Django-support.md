@@ -19,11 +19,11 @@ This view only responds to the GET method and takes the same arguments of the ge
 
 Thumbor also comes with an URL module that you can just include in your django project, like this:
 
-    from django.conf.urls.defaults import *
+    from django.urls import include, path
 
-    urlpatterns = patterns('',
-        (r"^gen_url/", include('libthumbor.django.urls')),
-    )
+    urlpatterns = [
+        path("", include("libthumbor.django.urls")),
+    ]
 
 That way your project gets the following urls:
 
