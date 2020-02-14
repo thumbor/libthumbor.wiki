@@ -1,6 +1,6 @@
 ## Requirements
 
-lithumbor works with Python 2.5 and later.
+lithumbor works with Python 3.7 and later.
 
 It also requires pyCrypto to be installed. It can be easily installed with `pip install pyCrypto`.
 
